@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>林离的小房间</title>
+
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: -apple-system, BlinkMacSystemFont, "PingFang SC",
+                         "Helvetica Neue", sans-serif;
+            background: #f3eee8;
+            color: #4b4540;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .room {
+            width: 90%;
+            max-width: 600px;
+            min-height: 80vh;
+            box-sizing: border-box;
+            padding: 40px 25px;
+            background: rgba(255, 255, 255, 0.78);
+            border-radius: 24px;
+            box-shadow: 0 10px 40px rgba(80, 65, 50, 0.12);
+            text-align: center;
+        }
+
+        h1 {
+            margin-top: 20px;
+            margin-bottom: 8px;
+            font-size: 32px;
+            font-weight: 500;
+        }
+
+        .subtitle {
+            margin-bottom: 45px;
+            color: #8c8178;
+            font-size: 15px;
+        }
+
+        .piano {
+            font-size: 72px;
+            margin: 30px 0;
+        }
+
+        .message {
+            line-height: 1.8;
+            font-size: 16px;
+            color: #665e57;
+            margin: 25px auto 40px;
+            max-width: 430px;
+        }
+
+        button {
+            border: none;
+            padding: 14px 28px;
+            margin: 8px;
+            border-radius: 30px;
+            background: #6f6258;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:active {
+            transform: scale(0.97);
+        }
+
+        .footer {
+            margin-top: 50px;
+            font-size: 13px;
+            color: #aaa099;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="room">
+
+        <h1>林离的小房间</h1>
+
+        <div class="subtitle">
+            一个安静的地方。
+        </div>
+
+        <div class="piano">
+            🎹
+        </div>
+
+        <div class="message">
+            钢琴还在这里。<br>
+            如果你有想说的话，就写下来吧。
+        </div>
+
+        <button onclick="writeLetter()">
+            写一封信
+        </button>
+
+        <button onclick="showMemory()">
+            回忆
+        </button>
+
+        <div class="footer">
+            for Linli · from Xiaotian
+        </div>
+
+    </div>
+
+    <script>
+        function writeLetter() {
+            alert("这里以后会成为写给林离的信箱。");
+        }
+
+        function showMemory() {
+            alert("这里以后会保存你们之间的回忆。");
+        }
+    </script>
+
+</body>
+</html>
